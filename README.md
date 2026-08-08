@@ -35,6 +35,7 @@ Currently upskilling and building the technical foundation I need for a Data Eng
 
 ![Git](https://img.shields.io/badge/Git-black?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-black?style=flat-square&logo=github&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-black?style=flat-square&logo=powerbi&logoColor=white)
 ![DSA Basics](https://img.shields.io/badge/DSA%20Basics-black?style=flat-square)
 
 ---

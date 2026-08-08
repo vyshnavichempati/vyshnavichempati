@@ -25,6 +25,7 @@ Currently upskilling and building the technical foundation I need for a Data Eng
 ![Databases](https://img.shields.io/badge/Databases-black?style=flat-square)
 ![ETL/ELT](https://img.shields.io/badge/ETL%2FELT-black?style=flat-square)
 ![Data Warehousing](https://img.shields.io/badge/Data%20Warehousing-black?style=flat-square)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-black?style=flat-square)
 
 **Cloud**
 

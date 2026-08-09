@@ -38,14 +38,7 @@ Currently upskilling and building the technical foundation I need for a Data Eng
 ![Power BI](https://img.shields.io/badge/Power%20BI-black?style=flat-square&logo=powerbi&logoColor=white)
 ![DSA Basics](https://img.shields.io/badge/DSA%20Basics-black?style=flat-square)
 
----
 
-### Featured Projects
-
-**rewind.ai — RAG Application** 🚧 *in progress*
-A Retrieval-Augmented Generation application. Repo link coming soon.
-
----
 
 ### GitHub Stats
 
